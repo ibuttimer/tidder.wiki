@@ -21,7 +21,7 @@ Third parties do not see or have access to information obtained by the Applicati
 You can stop all collection of information by the Application easily by uninstalling the Application. You may use the standard uninstall processes as may be available as part of your mobile device or via the mobile application marketplace or network.
 
 ### Data Retention Policy, Managing Your Information ###
-We do not retain any User Provided data.
+We do not retain any User Provided data, other than subreddit and subreddit posting information which the user chooses to save.
  
 ### Children ###
 We do not use the Application to knowingly solicit data from or market to children under the age of 13. If a parent or guardian becomes aware that his or her child has provided us with information without their consent, he or she should contact us at ibuttimer.ib@gmail.com. We will delete such information from our files within a reasonable time.

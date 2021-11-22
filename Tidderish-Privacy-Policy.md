@@ -1,8 +1,8 @@
 # **PRIVACY POLICY FOR TIDDER** #
 
-*Version 1.00 2 July 2018*
+*Version 2.00 22 November 2021*
 
-This privacy policy governs your use of the software application Tidder (“Application”) for mobile devices that was created by Ian Buttimer. The Application may be used to read content posted on [Reddit](https://www.reddit.com/). 
+This privacy policy governs your use of the software application Tidderish (“Application”) for mobile devices that was created by Ian Buttimer. The Application may be used to read content posted on [Reddit](https://www.reddit.com/). 
  
 ## What information does the Application obtain and how is it used? ##
 ### User Provided Information ###

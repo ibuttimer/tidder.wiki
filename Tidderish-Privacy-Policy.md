@@ -1,4 +1,4 @@
-# **PRIVACY POLICY FOR TIDDER** #
+# **PRIVACY POLICY FOR TIDDERISH** #
 
 *Version 2.00 22 November 2021*
 
